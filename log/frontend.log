@@ -1,0 +1,81 @@
+
+> frontend@0.0.0 dev
+> vite
+
+
+  VITE v7.1.12  ready in 1065 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+  ➜  Vue DevTools: Open http://localhost:5173/__devtools__/ as a separate window
+  ➜  Vue DevTools: Press Alt(⌥)+Shift(⇧)+D in App to toggle the Vue DevTools
+2:51:38 PM [vite] (client) hmr update /src/App.vue
+2:51:39 PM [vite] Internal server error: Single file component can contain only one <script setup> element
+  Plugin: vite:vue
+  File: /home/m-yamana/my_project/java/calculator/frontend/src/App.vue
+      at createDuplicateBlockError (/home/m-yamana/my_project/java/calculator/frontend/node_modules/@vue/compiler-sfc/dist/compiler-sfc.cjs.js:1931:15)
+      at /home/m-yamana/my_project/java/calculator/frontend/node_modules/@vue/compiler-sfc/dist/compiler-sfc.cjs.js:1851:21
+      at Array.forEach (<anonymous>)
+      at Object.parse$1 [as parse] (/home/m-yamana/my_project/java/calculator/frontend/node_modules/@vue/compiler-sfc/dist/compiler-sfc.cjs.js:1809:16)
+      at createDescriptor (file:///home/m-yamana/my_project/java/calculator/frontend/node_modules/@vitejs/plugin-vue/dist/index.js:79:42)
+      at transformMain (file:///home/m-yamana/my_project/java/calculator/frontend/node_modules/@vitejs/plugin-vue/dist/index.js:1633:33)
+      at TransformPluginContext.handler (file:///home/m-yamana/my_project/java/calculator/frontend/node_modules/@vitejs/plugin-vue/dist/index.js:2045:27)
+      at file:///home/m-yamana/my_project/java/calculator/frontend/node_modules/vite-plugin-inspect/dist/shared/vite-plugin-inspect.BzUKaD4x.mjs:403:26
+      at hook.handler (file:///home/m-yamana/my_project/java/calculator/frontend/node_modules/vite-plugin-inspect/dist/shared/vite-plugin-inspect.BzUKaD4x.mjs:376:14)
+      at EnvironmentPluginContainer.transform (file:///home/m-yamana/my_project/java/calculator/frontend/node_modules/vite/dist/node/chunks/config.js:30905:51)
+2:57:17 PM [vite] (client) Pre-transform error: Single file component can contain only one <script setup> element
+  Plugin: vite:vue
+  File: /home/m-yamana/my_project/java/calculator/frontend/src/App.vue
+2:57:17 PM [vite] Internal server error: Single file component can contain only one <script setup> element
+  Plugin: vite:vue
+  File: /home/m-yamana/my_project/java/calculator/frontend/src/App.vue
+      at createDuplicateBlockError (/home/m-yamana/my_project/java/calculator/frontend/node_modules/@vue/compiler-sfc/dist/compiler-sfc.cjs.js:1931:15)
+      at /home/m-yamana/my_project/java/calculator/frontend/node_modules/@vue/compiler-sfc/dist/compiler-sfc.cjs.js:1851:21
+      at Array.forEach (<anonymous>)
+      at Object.parse$1 [as parse] (/home/m-yamana/my_project/java/calculator/frontend/node_modules/@vue/compiler-sfc/dist/compiler-sfc.cjs.js:1809:16)
+      at createDescriptor (file:///home/m-yamana/my_project/java/calculator/frontend/node_modules/@vitejs/plugin-vue/dist/index.js:79:42)
+      at transformMain (file:///home/m-yamana/my_project/java/calculator/frontend/node_modules/@vitejs/plugin-vue/dist/index.js:1633:33)
+      at TransformPluginContext.handler (file:///home/m-yamana/my_project/java/calculator/frontend/node_modules/@vitejs/plugin-vue/dist/index.js:2045:27)
+      at file:///home/m-yamana/my_project/java/calculator/frontend/node_modules/vite-plugin-inspect/dist/shared/vite-plugin-inspect.BzUKaD4x.mjs:403:26
+      at hook.handler (file:///home/m-yamana/my_project/java/calculator/frontend/node_modules/vite-plugin-inspect/dist/shared/vite-plugin-inspect.BzUKaD4x.mjs:376:14)
+      at EnvironmentPluginContainer.transform (file:///home/m-yamana/my_project/java/calculator/frontend/node_modules/vite/dist/node/chunks/config.js:30905:51)
+2:58:20 PM [vite] Internal server error: Single file component can contain only one <script setup> element
+  Plugin: vite:vue
+  File: /home/m-yamana/my_project/java/calculator/frontend/src/App.vue
+      at createDuplicateBlockError (/home/m-yamana/my_project/java/calculator/frontend/node_modules/@vue/compiler-sfc/dist/compiler-sfc.cjs.js:1931:15)
+      at /home/m-yamana/my_project/java/calculator/frontend/node_modules/@vue/compiler-sfc/dist/compiler-sfc.cjs.js:1851:21
+      at Array.forEach (<anonymous>)
+      at Object.parse$1 [as parse] (/home/m-yamana/my_project/java/calculator/frontend/node_modules/@vue/compiler-sfc/dist/compiler-sfc.cjs.js:1809:16)
+      at createDescriptor (file:///home/m-yamana/my_project/java/calculator/frontend/node_modules/@vitejs/plugin-vue/dist/index.js:79:42)
+      at transformMain (file:///home/m-yamana/my_project/java/calculator/frontend/node_modules/@vitejs/plugin-vue/dist/index.js:1633:33)
+      at TransformPluginContext.handler (file:///home/m-yamana/my_project/java/calculator/frontend/node_modules/@vitejs/plugin-vue/dist/index.js:2045:27)
+      at file:///home/m-yamana/my_project/java/calculator/frontend/node_modules/vite-plugin-inspect/dist/shared/vite-plugin-inspect.BzUKaD4x.mjs:403:26
+      at hook.handler (file:///home/m-yamana/my_project/java/calculator/frontend/node_modules/vite-plugin-inspect/dist/shared/vite-plugin-inspect.BzUKaD4x.mjs:376:14)
+      at EnvironmentPluginContainer.transform (file:///home/m-yamana/my_project/java/calculator/frontend/node_modules/vite/dist/node/chunks/config.js:30905:51)
+2:58:23 PM [vite] Internal server error: Single file component can contain only one <script setup> element
+  Plugin: vite:vue
+  File: /home/m-yamana/my_project/java/calculator/frontend/src/App.vue
+      at createDuplicateBlockError (/home/m-yamana/my_project/java/calculator/frontend/node_modules/@vue/compiler-sfc/dist/compiler-sfc.cjs.js:1931:15)
+      at /home/m-yamana/my_project/java/calculator/frontend/node_modules/@vue/compiler-sfc/dist/compiler-sfc.cjs.js:1851:21
+      at Array.forEach (<anonymous>)
+      at Object.parse$1 [as parse] (/home/m-yamana/my_project/java/calculator/frontend/node_modules/@vue/compiler-sfc/dist/compiler-sfc.cjs.js:1809:16)
+      at createDescriptor (file:///home/m-yamana/my_project/java/calculator/frontend/node_modules/@vitejs/plugin-vue/dist/index.js:79:42)
+      at transformMain (file:///home/m-yamana/my_project/java/calculator/frontend/node_modules/@vitejs/plugin-vue/dist/index.js:1633:33)
+      at TransformPluginContext.handler (file:///home/m-yamana/my_project/java/calculator/frontend/node_modules/@vitejs/plugin-vue/dist/index.js:2045:27)
+      at file:///home/m-yamana/my_project/java/calculator/frontend/node_modules/vite-plugin-inspect/dist/shared/vite-plugin-inspect.BzUKaD4x.mjs:403:26
+      at hook.handler (file:///home/m-yamana/my_project/java/calculator/frontend/node_modules/vite-plugin-inspect/dist/shared/vite-plugin-inspect.BzUKaD4x.mjs:376:14)
+      at EnvironmentPluginContainer.transform (file:///home/m-yamana/my_project/java/calculator/frontend/node_modules/vite/dist/node/chunks/config.js:30905:51)
+2:58:24 PM [vite] Internal server error: Single file component can contain only one <script setup> element
+  Plugin: vite:vue
+  File: /home/m-yamana/my_project/java/calculator/frontend/src/App.vue
+      at createDuplicateBlockError (/home/m-yamana/my_project/java/calculator/frontend/node_modules/@vue/compiler-sfc/dist/compiler-sfc.cjs.js:1931:15)
+      at /home/m-yamana/my_project/java/calculator/frontend/node_modules/@vue/compiler-sfc/dist/compiler-sfc.cjs.js:1851:21
+      at Array.forEach (<anonymous>)
+      at Object.parse$1 [as parse] (/home/m-yamana/my_project/java/calculator/frontend/node_modules/@vue/compiler-sfc/dist/compiler-sfc.cjs.js:1809:16)
+      at createDescriptor (file:///home/m-yamana/my_project/java/calculator/frontend/node_modules/@vitejs/plugin-vue/dist/index.js:79:42)
+      at transformMain (file:///home/m-yamana/my_project/java/calculator/frontend/node_modules/@vitejs/plugin-vue/dist/index.js:1633:33)
+      at TransformPluginContext.handler (file:///home/m-yamana/my_project/java/calculator/frontend/node_modules/@vitejs/plugin-vue/dist/index.js:2045:27)
+      at file:///home/m-yamana/my_project/java/calculator/frontend/node_modules/vite-plugin-inspect/dist/shared/vite-plugin-inspect.BzUKaD4x.mjs:403:26
+      at hook.handler (file:///home/m-yamana/my_project/java/calculator/frontend/node_modules/vite-plugin-inspect/dist/shared/vite-plugin-inspect.BzUKaD4x.mjs:376:14)
+      at EnvironmentPluginContainer.transform (file:///home/m-yamana/my_project/java/calculator/frontend/node_modules/vite/dist/node/chunks/config.js:30905:51)
+Killed

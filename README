@@ -1,0 +1,8 @@
+アプリ起動
+./start-server.sh
+
+アプリ停止
+./stop-server.sh
+
+port = 5173(vue.js)
+port = 8080(java HTTPサーバー)
